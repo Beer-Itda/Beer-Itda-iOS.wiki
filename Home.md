@@ -1,0 +1,2 @@
+### [Issue, PR Convention](https://github.com/iamcho2/Beer-Itda-iOS/wiki/Issue,-PR-Convention)
+### [Branch strategy, naming convention](https://github.com/iamcho2/Beer-Itda-iOS/wiki/Branch-strategy-and-naming-convention)
